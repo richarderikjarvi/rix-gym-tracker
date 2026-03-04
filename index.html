@@ -76,12 +76,50 @@ const STORAGE_KEY = "minimalGymPWA_v1";
 
 const defaultState = () => ({
   exercises: [
-    mkExercise("Bench Press"),
-    mkExercise("Squat"),
-    mkExercise("Deadlift"),
-    mkExercise("Overhead Press"),
-    mkExercise("Barbell Row")
-  ],
+  // Chest
+  mkExercise("Bench Press"),
+  mkExercise("Incline Dumbbell Press"),
+  mkExercise("Dumbbell Bench Press"),
+  mkExercise("Chest Fly (Machine)"),
+  mkExercise("Push-up"),
+  mkExercise("Dips"),
+
+  // Back
+  mkExercise("Pull-up"),
+  mkExercise("Lat Pulldown"),
+  mkExercise("Barbell Row"),
+  mkExercise("Seated Cable Row"),
+  mkExercise("One-Arm Dumbbell Row"),
+  mkExercise("Face Pull"),
+
+  // Legs
+  mkExercise("Squat"),
+  mkExercise("Front Squat"),
+  mkExercise("Romanian Deadlift"),
+  mkExercise("Deadlift"),
+  mkExercise("Leg Press"),
+  mkExercise("Leg Extension"),
+  mkExercise("Leg Curl (Machine)"),
+  mkExercise("Calf Raise"),
+
+  // Shoulders
+  mkExercise("Overhead Press"),
+  mkExercise("Dumbbell Shoulder Press"),
+  mkExercise("Lateral Raise"),
+  mkExercise("Rear Delt Fly"),
+
+  // Arms
+  mkExercise("Barbell Curl"),
+  mkExercise("Dumbbell Curl"),
+  mkExercise("Hammer Curl"),
+  mkExercise("Tricep Pushdown"),
+  mkExercise("Skull Crushers"),
+
+  // Core
+  mkExercise("Plank"),
+  mkExercise("Hanging Leg Raise"),
+  mkExercise("Cable Crunch")
+],
   workouts: [],
   activeWorkoutId: null
 });
